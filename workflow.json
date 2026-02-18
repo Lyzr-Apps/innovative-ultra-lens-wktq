@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "chat_agent",
+      "type": "Agent",
+      "label": "Chat Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "chat_agent"
+    }
+  ]
+}

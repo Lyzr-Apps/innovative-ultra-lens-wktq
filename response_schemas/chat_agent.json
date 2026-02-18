@@ -1,0 +1,10 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "6995ac891055ffd099be87e5",
+  "agent_type": "json",
+  "accessor": "result.response",
+  "has_module_outputs": false,
+  "schema": {
+    "response": "string"
+  }
+}
